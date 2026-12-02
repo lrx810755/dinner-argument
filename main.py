@@ -9,6 +9,7 @@ from pathlib import Path
 # One sentence stating an unpopular opinion about food.
 # One sentence, 113 characters and 24 words, within the 1-180 character and 25-word limits.
 # Entry is 113 chars of a 180-char limit; entry.txt has no trailing newline.
+# Verified 2026-12-02: run exits 0, entry.txt byte-exact, no trailing newline.
 LINE = "Cereal is soup, and anyone who eats it with a fork is just a coward with a bowl of cold broth and no convictions."
 
 
